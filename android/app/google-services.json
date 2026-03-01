@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "679115772300",
+    "firebase_url": "https://safeband-e9c1b-default-rtdb.firebaseio.com",
+    "project_id": "safeband-e9c1b",
+    "storage_bucket": "safeband-e9c1b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:679115772300:android:b422a2fa924579ed6a46a9",
+        "android_client_info": {
+          "package_name": "rwu.it.safeband"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCy-Ae9z_z5dViXpvBc_3ed78IpiLGOJKM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
