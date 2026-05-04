@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SafeBand Alert</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f7fb;
+        color: #10233f;
+      }
+
+      .wrapper {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+      }
+
+      .card {
+        width: 100%;
+        max-width: 520px;
+        background: #ffffff;
+        border-radius: 18px;
+        padding: 24px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: 28px;
+      }
+
+      p {
+        margin: 0 0 12px;
+        line-height: 1.5;
+      }
+
+      .label {
+        font-weight: bold;
+        margin-top: 14px;
+      }
+
+      .value {
+        background: #f0f4fa;
+        padding: 12px;
+        border-radius: 12px;
+        word-break: break-word;
+        margin-top: 6px;
+      }
+
+      .btn {
+        display: inline-block;
+        margin-top: 18px;
+        padding: 12px 18px;
+        border-radius: 12px;
+        background: #163b79;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      .small {
+        margin-top: 12px;
+        color: #5b6b84;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="card">
+        <h1>SafeBand Emergency Alert</h1>
+        <p>Location details received.</p>
+
+        <div class="label">Latitude</div>
+        <div id="lat" class="value">-</div>
+
+        <div class="label">Longitude</div>
+        <div id="lng" class="value">-</div>
+
+        <div class="label">Label</div>
+        <div id="label" class="value">SafeBand</div>
+
+        <a id="openBtn" class="btn" href="#">Open in SafeBand App</a>
+
+        <div class="small">
+          If the app does not open automatically, tap the button above.
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const url = new URL(window.location.href);
+      const lat = url.searchParams.get('lat') || '';
+      const lng = url.searchParams.get('lng') || '';
+      const label = url.searchParams.get('label') || 'SafeBand';
+
+      document.getElementById('lat').textContent = lat || '-';
+      document.getElementById('lng').textContent = lng || '-';
+      document.getElementById('label').textContent = label;
+
+      document.getElementById('openBtn').href = window.location.href;
+    </script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "rwu.it.safeband",
+      "sha256_cert_fingerprints": [
+        "88:7E:0F:4C:17:FF:26:B3:49:EE:94:52:9A:69:21:0F:B0:93:E3:EA:1F:26:C3:E2:3B:B0:8E:7D:05:58:17:EB"
+      ]
+    }
+  }
+]

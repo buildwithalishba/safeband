@@ -1,46 +1,30 @@
+// ==========================
+// lib/guardian/tabs/guardian_settings_tab.dart
+// ==========================
 import 'package:flutter/material.dart';
+import '../../ui/guardian_ui.dart';
 
 class GuardianSettingsTab extends StatelessWidget {
   const GuardianSettingsTab({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: const Text('Settings & Safe Zones')),
-      body: Padding(
-        padding: const EdgeInsets.all(16.0),
-        child: Column(
-          children: [
-            // Safe Zone Setup Section
-            const Text(
-              'Set Safe Zone',
-              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
-            ),
-            const SizedBox(height: 10),
-            ElevatedButton(
-              onPressed: () {},
-              child: const Text("Set Safe Zone"),
-            ),
-            const SizedBox(height: 20),
+    final bottomPad = MediaQuery.of(context).padding.bottom + 110;
 
-            // Notification Settings Section
-            const Text(
-              'Notifications Settings',
-              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
-            ),
-            SwitchListTile(
-              title: const Text('Enable SOS Notifications'),
-              value: true,
-              onChanged: (bool value) {},
-            ),
-            SwitchListTile(
-              title: const Text('Enable Location Alerts'),
-              value: true,
-              onChanged: (bool value) {},
-            ),
-          ],
+    return ListView(
+      padding: EdgeInsets.fromLTRB(16, 14, 16, bottomPad),
+      children: const [
+        SectionTitle(
+          "Settings",
+          subtitle: "Filhal empty — toggles & preferences baad mein yahan.",
         ),
-      ),
+        SizedBox(height: 14),
+        EmptyTabCard(
+          icon: Icons.settings_outlined,
+          title: "Settings (Empty)",
+          message: "Next: notifications + safe-zone + privacy.",
+        ),
+      ],
     );
   }
 }
